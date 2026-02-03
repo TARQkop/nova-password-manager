@@ -1,0 +1,57 @@
+# .gitignore for Python projects (Password Manager)
+# Ignore Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Ignore virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Ignore IDE/editor config files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.swp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs, databases and build artifacts
+*.log
+*.sqlite3
+*.db
+build/
+dist/
+*.egg-info/
+pip-wheel-metadata/
+
+# Test and coverage
+.coverage
+htmlcov/
+.tox/
+
+# Type checkers / caches
+.mypy_cache/
+.cache/
+
+# Jupyter
+.ipynb_checkpoints
+
+# Environment and secrets (review before committing)
+.env
+*.env
+accounts.json
+secrets.json
+
+# PyInstaller
+*.spec
+
+# Compiled extensions
+*.so
+
+# If you need to keep any of the above files tracked, remove them from this file and commit accordingly
